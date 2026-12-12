@@ -36,8 +36,9 @@ public:
         testID(); testPrice();
     }   
     void input(std::istream& is = std::cin)
-    {//input: 매개변수를 std::istream&로, 기본값은 std::cin으로
-     // std::cin -> is
+    {
+//input: 매개변수를 std::istream&로, 기본값은 std::cin으로
+// std::cin -> is
         std::cout << "Enter book title: ";
         std::getline(is >> std::ws, title);//std::cin >> title;
         std::cout << "Enter book id: ";
@@ -46,7 +47,8 @@ public:
         is >> price; testPrice();
     }
     friend std::istream& operator>>(std::istream& is, book& b)
-    {//입력연산자>>: input함수를 이용
+    {
+//입력연산자>>: input함수를 이용
         b.input(is);        
         return is;
     }        
